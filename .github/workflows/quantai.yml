@@ -17,6 +17,7 @@ jobs:
       - run: python3 scripts/collect.py
       - run: python3 scripts/analyze.py
       - run: python3 scripts/paper.py
+      - run: python3 scripts/audit.py
       - run: |
           git config user.name "QuantAI data"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
