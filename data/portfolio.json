@@ -1,0 +1,17 @@
+{
+  "cash": 5000.0,
+  "positions": {},
+  "trades": [],
+  "last_date": "2026-12-20",
+  "peak": 5000.0,
+  "equity": 5000.0,
+  "blocked": false,
+  "history": [
+    {
+      "date": "2026-12-20",
+      "equity": 5000.0
+    }
+  ],
+  "status": "ok",
+  "checked": "2026-12-21T06:12:00.775363+00:00"
+}
