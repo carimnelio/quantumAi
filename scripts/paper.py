@@ -26,7 +26,7 @@ try:
             proceeds=v["qty"]*price*(1-fee); s["cash"]+=proceeds
             s["trades"].append({"date":day,"asset":a,"side":"SELL","price":price,"amount":round(proceeds,2),"pnl":round(proceeds-v["cost"],2)})
             del s["positions"][a]
-    if not daily and not s["blocked"]:
+    if False:  # New entries paused pending unified EUR ledger and risk gate
         for a in assets:
             if signals[a] and a not in s["positions"] and s["cash"]>=240:
                 price=prices[a]; qty=240/(price*(1+fee)); s["cash"]-=240
