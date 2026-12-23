@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-22T10:03:29.116058+00:00",
-  "source_updated": "2026-12-22T10:03:28.928021+00:00",
+  "generated": "2026-12-23T09:52:22.807330+00:00",
+  "source_updated": "2026-12-23T09:52:22.738333+00:00",
   "mode": "historical evaluation, not live portfolio",
   "assets": {
     "BTC": {
       "development": [
         {
           "strategy": "MA10/30",
-          "equity": 4958.74,
-          "return_pct": -0.825,
+          "equity": 4962.93,
+          "return_pct": -0.741,
           "drawdown": 81.42,
-          "reference": 4916.67,
+          "reference": 4919.6,
           "executions": 25
         },
         {
           "strategy": "Trend20",
-          "equity": 4972.52,
-          "return_pct": -0.55,
+          "equity": 4976.29,
+          "return_pct": -0.474,
           "drawdown": 110.85,
-          "reference": 4916.67,
+          "reference": 4919.6,
           "executions": 58
         },
         {
@@ -26,7 +26,7 @@
           "equity": 4933.87,
           "return_pct": -1.323,
           "drawdown": 146.26,
-          "reference": 4916.67,
+          "reference": 4919.6,
           "executions": 28
         }
       ],
@@ -36,11 +36,11 @@
         "equity": 5052.06,
         "return_pct": 1.041,
         "drawdown": 18.45,
-        "reference": 4908.59,
+        "reference": 4917.89,
         "executions": 18
       },
-      "from": "2026-05-19",
-      "to": "2026-12-21"
+      "from": "2026-05-20",
+      "to": "2026-12-22"
     },
     "ETH": {
       "development": [
@@ -49,7 +49,7 @@
           "equity": 5088.75,
           "return_pct": 1.775,
           "drawdown": 170.49,
-          "reference": 4893.1,
+          "reference": 4900.51,
           "executions": 28
         },
         {
@@ -57,16 +57,16 @@
           "equity": 4964.03,
           "return_pct": -0.719,
           "drawdown": 152.44,
-          "reference": 4893.1,
+          "reference": 4900.51,
           "executions": 48
         },
         {
           "strategy": "RSI14",
-          "equity": 4912.52,
-          "return_pct": -1.75,
+          "equity": 4912.15,
+          "return_pct": -1.757,
           "drawdown": 155.05,
-          "reference": 4893.1,
-          "executions": 24
+          "reference": 4900.51,
+          "executions": 25
         }
       ],
       "selected": "MA10/30",
@@ -75,28 +75,28 @@
         "equity": 5040.4,
         "return_pct": 0.808,
         "drawdown": 33.26,
-        "reference": 4940.66,
+        "reference": 4946.79,
         "executions": 4
       },
-      "from": "2026-05-19",
-      "to": "2026-12-21"
+      "from": "2026-05-20",
+      "to": "2026-12-22"
     },
     "SOL": {
       "development": [
         {
           "strategy": "MA10/30",
-          "equity": 4963.92,
-          "return_pct": -0.722,
-          "drawdown": 132.54,
-          "reference": 4831.68,
-          "executions": 23
+          "equity": 4987.35,
+          "return_pct": -0.253,
+          "drawdown": 134.63,
+          "reference": 4837.87,
+          "executions": 21
         },
         {
           "strategy": "Trend20",
-          "equity": 4905.34,
-          "return_pct": -1.893,
+          "equity": 4924.27,
+          "return_pct": -1.515,
           "drawdown": 171.1,
-          "reference": 4831.68,
+          "reference": 4837.87,
           "executions": 52
         },
         {
@@ -104,21 +104,21 @@
           "equity": 4913.67,
           "return_pct": -1.727,
           "drawdown": 210.46,
-          "reference": 4831.68,
+          "reference": 4837.87,
           "executions": 32
         }
       ],
       "selected": "MA10/30",
       "evaluation": {
         "strategy": "MA10/30",
-        "equity": 5119.35,
-        "return_pct": 2.387,
+        "equity": 5114.26,
+        "return_pct": 2.285,
         "drawdown": 56.79,
-        "reference": 4936.35,
+        "reference": 4939.96,
         "executions": 6
       },
-      "from": "2026-05-19",
-      "to": "2026-12-21"
+      "from": "2026-05-20",
+      "to": "2026-12-22"
     }
   }
 }
