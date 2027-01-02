@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T10:56:34.912893+00:00",
-  "source_updated": "2027-01-01T10:56:34.856782+00:00",
+  "generated": "2027-01-02T10:14:11.016405+00:00",
+  "source_updated": "2027-01-02T10:14:10.914696+00:00",
   "mode": "historical evaluation, not live portfolio",
   "assets": {
     "BTC": {
@@ -10,7 +10,7 @@
           "equity": 4972.69,
           "return_pct": -0.546,
           "drawdown": 81.42,
-          "reference": 4916.53,
+          "reference": 4919.95,
           "executions": 24
         },
         {
@@ -18,29 +18,29 @@
           "equity": 4982.06,
           "return_pct": -0.359,
           "drawdown": 110.85,
-          "reference": 4916.53,
+          "reference": 4919.95,
           "executions": 56
         },
         {
           "strategy": "RSI14",
-          "equity": 4933.87,
-          "return_pct": -1.323,
+          "equity": 4933.5,
+          "return_pct": -1.33,
           "drawdown": 146.26,
-          "reference": 4916.53,
-          "executions": 28
+          "reference": 4919.95,
+          "executions": 29
         }
       ],
       "selected": "Trend20",
       "evaluation": {
         "strategy": "Trend20",
-        "equity": 5067.66,
-        "return_pct": 1.353,
+        "equity": 5056.84,
+        "return_pct": 1.137,
         "drawdown": 18.45,
-        "reference": 4935.86,
+        "reference": 4927.35,
         "executions": 19
       },
-      "from": "2026-05-29",
-      "to": "2026-12-31"
+      "from": "2026-05-30",
+      "to": "2027-01-01"
     },
     "ETH": {
       "development": [
@@ -49,7 +49,7 @@
           "equity": 5088.75,
           "return_pct": 1.775,
           "drawdown": 170.49,
-          "reference": 4916.63,
+          "reference": 4921.53,
           "executions": 28
         },
         {
@@ -57,29 +57,29 @@
           "equity": 4982.53,
           "return_pct": -0.349,
           "drawdown": 152.44,
-          "reference": 4916.63,
+          "reference": 4921.53,
           "executions": 46
         },
         {
           "strategy": "RSI14",
-          "equity": 4890.55,
-          "return_pct": -2.189,
+          "equity": 4896.88,
+          "return_pct": -2.062,
           "drawdown": 155.05,
-          "reference": 4916.63,
+          "reference": 4921.53,
           "executions": 25
         }
       ],
       "selected": "MA10/30",
       "evaluation": {
         "strategy": "MA10/30",
-        "equity": 5047.15,
-        "return_pct": 0.943,
+        "equity": 5039.36,
+        "return_pct": 0.787,
         "drawdown": 38.48,
-        "reference": 4969.41,
+        "reference": 4961.97,
         "executions": 5
       },
-      "from": "2026-05-29",
-      "to": "2026-12-31"
+      "from": "2026-05-30",
+      "to": "2027-01-01"
     },
     "SOL": {
       "development": [
@@ -88,7 +88,7 @@
           "equity": 5018.2,
           "return_pct": 0.364,
           "drawdown": 134.63,
-          "reference": 4840.24,
+          "reference": 4841.76,
           "executions": 20
         },
         {
@@ -96,29 +96,29 @@
           "equity": 4934.25,
           "return_pct": -1.315,
           "drawdown": 171.1,
-          "reference": 4840.24,
+          "reference": 4841.76,
           "executions": 50
         },
         {
           "strategy": "RSI14",
-          "equity": 4913.35,
-          "return_pct": -1.733,
+          "equity": 4912.98,
+          "return_pct": -1.74,
           "drawdown": 210.46,
-          "reference": 4840.24,
+          "reference": 4841.76,
           "executions": 33
         }
       ],
       "selected": "MA10/30",
       "evaluation": {
         "strategy": "MA10/30",
-        "equity": 5117.46,
-        "return_pct": 2.349,
-        "drawdown": 56.79,
-        "reference": 4951.6,
+        "equity": 5112.53,
+        "return_pct": 2.251,
+        "drawdown": 59.28,
+        "reference": 4945.95,
         "executions": 5
       },
-      "from": "2026-05-29",
-      "to": "2026-12-31"
+      "from": "2026-05-30",
+      "to": "2027-01-01"
     }
   }
 }
